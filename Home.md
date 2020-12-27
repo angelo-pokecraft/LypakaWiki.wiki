@@ -14,3 +14,6 @@ Jump to the plugin you need some information on:
 - PokéDuel
 - SafariZone
 - Population Control
+
+## Make sure to read:
+- [Requirements](https://github.com/yourioshelper/LypakaWiki/wiki/Requirements)
