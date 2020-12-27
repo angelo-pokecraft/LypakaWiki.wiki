@@ -17,6 +17,6 @@
 **Example Configs:**
 * [Configs](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Docs-Examples)
 
-**Quick Links:**\
-* [Discord](https://discord.gg/BYcpbJZcww)\
+**Quick Links:**
+* [Discord](https://discord.gg/BYcpbJZcww)
 * [Sponge Ore](https://ore.spongepowered.org/ryan96t)
