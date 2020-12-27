@@ -5,6 +5,7 @@
 **Plugin Basics:**
 * [PokéSearch](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Search)
 * [LegendaryGenerator](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator-Setup)
+* [GCES/GottaCatchEmSmall](https://github.com/angelo-pokecraft/LypakaWiki/wiki/GCES-GottaCatchEmSmall)
 
 **GCES add-on options:**
 * [soon](#)
