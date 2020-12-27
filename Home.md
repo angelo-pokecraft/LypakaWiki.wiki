@@ -15,9 +15,9 @@ Jump to the plugin you need some information on:
 - SafariZone
 - Population Control
 
-## Recommended Server Software:\
+## Recommended Server Software:
 *Generations:* [Forge Version: 1.12.2 - 14.23.5.2847](https://adfoc.us/serve/sitelinks/?id=271228&url=https://files.minecraftforge.net/maven/net/minecraftforge/forge/1.12.2-14.23.5.2847/forge-1.12.2-14.23.5.2847-installer.jar) **==** [SpongeForge Version: 1.12.2-2838-7.2.3](https://repo.spongepowered.org/maven/org/spongepowered/spongeforge/1.12.2-2838-7.2.3/spongeforge-1.12.2-2838-7.2.3.jar) \
-*Reforged:* [Forge Version: 1.12.2 - 14.23.5.2854](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.12.2.html) **==** [SpongeForge Version: 1.12.2-2838-7.3.0](https://repo.spongepowered.org/maven/org/spongepowered/spongeforge/1.12.2-2838-7.3.0/spongeforge-1.12.2-2838-7.3.0.jar)\
+*Reforged:* [Forge Version: 1.12.2 - 14.23.5.2854](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.12.2.html) **==** [SpongeForge Version: 1.12.2-2838-7.3.0](https://repo.spongepowered.org/maven/org/spongepowered/spongeforge/1.12.2-2838-7.3.0/spongeforge-1.12.2-2838-7.3.0.jar)
 
 ## Plugins work and have been tested on:
 ![Sponge Version](https://i.imgur.com/BVcwV1U.png)
