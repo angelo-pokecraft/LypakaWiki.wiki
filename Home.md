@@ -5,10 +5,10 @@ To learn more or try one of his plugins join the Discord lounge [here.](https://
 
 Jump to the plugin you need some information on:
 
-- [PokéSearch](https://github.com/yourioshelper/LypakaWiki/wiki/Pok%C3%A9Search)
+- [PokéSearch](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Search)
 - PokéBoosters
 - PixelSkills
-- [LegendaryGenerator](https://github.com/yourioshelper/LypakaWiki/wiki/LegendaryGenerator)
+- [LegendaryGenerator](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator)
 - GCES (GottaCatchEmSmall)
 - TM Factory
 - PokéDuel
@@ -16,4 +16,4 @@ Jump to the plugin you need some information on:
 - Population Control
 
 ## Make sure to read:
-- [Requirements](https://github.com/yourioshelper/LypakaWiki/wiki/Requirements)
+- [Requirements](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Requirements)
