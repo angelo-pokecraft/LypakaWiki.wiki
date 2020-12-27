@@ -5,7 +5,7 @@ To learn more or try one of his plugins join the Discord lounge [here.](https://
 
 Jump to the plugin you need some information on:
 
-- [PokéSearch](pokésearch.md)
+- [PokéSearch](PokéSearch.md)
 - PokéBoosters
 - PixelSkills
 - LegendaryGenerator
