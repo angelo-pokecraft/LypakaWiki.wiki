@@ -30,3 +30,50 @@ Biomes {
     }
 }
 ```
+## Normal Biome spawning
+Copy/Paste the conf file below into your **custom-spawn-settings.conf**
+
+```
+Biomes {
+    Blacklist {
+        "minecraft:ocean"=[
+            ""
+        ]
+    }
+    Whitelist {
+        "minecraft:plains"=[
+            ""
+        ]
+    }
+}
+Custom-Spawns {
+    "biomesoplenty:shrubland"=[
+        ""
+    ]
+}
+Dimensions {
+    Blacklist {
+        "minecraft:nether"=[
+            ""
+        ]
+    }
+    Whitelist {
+        "pixelmon:ultra_space"=[
+            "",
+            ""
+        ]
+    }
+}
+Worlds {
+    Blacklist {
+        "pixelbuilt"=[
+            ""
+        ]
+    }
+    Whitelist {
+        "legendaryworld"=[
+            ""
+        ]
+    }
+}
+```
