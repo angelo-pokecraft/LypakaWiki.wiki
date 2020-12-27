@@ -15,5 +15,9 @@ Jump to the plugin you need some information on:
 - SafariZone
 - Population Control
 
+## Plugins work and have been tested on:
+![Sponge Version](https://i.imgur.com/BVcwV1U.png)
+![Nucleus Version Info](https://i.imgur.com/abafj0Q.png)
+
 ## Make sure to read:
 - [Requirements](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Requirements)
