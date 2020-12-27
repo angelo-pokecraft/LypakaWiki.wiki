@@ -4,10 +4,10 @@
 
 **Plugin Basics:**
 * [PokéSearch](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Search)
-* [LegendaryGenerator](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator)
+* [LegendaryGenerator](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator-Setup)
 
-**Plugin Advanced Setups:**
-* [LegendaryGenerator](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator-Advanced)
+**GCES add-on options:**
+
 
 **Bug-Fixes (Config edits)
 * [LG-Gens](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator-Generations-hotfix-nullpointer-error)
