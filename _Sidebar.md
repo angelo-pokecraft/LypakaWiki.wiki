@@ -7,7 +7,7 @@
 * [LegendaryGenerator](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator-Setup)
 
 **GCES add-on options:**
-* 
+* [soon](#)
 
 **Bug-Fixes (Config edits)**
 * [LG-Gens](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator-Generations-hotfix-nullpointer-error)
