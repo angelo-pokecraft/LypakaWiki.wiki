@@ -68,16 +68,16 @@ Catching is impossible, even with Master Balls, Until they obtain the special pe
 
 ## TrainerCommands sidemod (Tier-Up when the player wins)
 *Perm needed in LuckPerms:* gces.command.admin, gces.command.list, trainercommands.command.tedit
-`
+```
 /tedit add loss gces addperm @pl <perm>
 /tedit add loss gces setlvl Catching @pl <number>
 /tedit add loss gces setlvl Leveling @pl <number>
-`
+```
 
 ## Admin Commands
 *Perm needed in LuckPerms:* gces.command.admin, gces.command.list
-`
+```
 /gces getlvl <playername> <Catching/Leveling>
 /gces removeperm <playername> <perm>
 /gces lvlup <Catching/Leveling> <playername>
-`
+```
