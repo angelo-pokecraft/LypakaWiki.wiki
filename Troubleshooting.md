@@ -2,7 +2,7 @@
 
 ## Step 1:
 Make sure you are on the **Latest** versions of the plugin(s) you are using!\
-To get faster plugin updates consider joining the [Discord.](https://discord.gg/BYcpbJZcww)\
+To get faster plugin updates consider joining the [Discord.](https://discord.gg/BYcpbJZcww)
 
 > All is updated, But still having issues?
 
