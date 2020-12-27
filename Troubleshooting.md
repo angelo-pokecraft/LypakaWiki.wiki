@@ -1,12 +1,12 @@
 ### Troubleshooting in a few simple steps!
 
-##Step 1:
+## Step 1:
 Make sure you are on the **Latest** versions of the plugin(s) you are using!\
 To get faster plugin updates consider joining the [Discord.](https://discord.gg/BYcpbJZcww)\
 
 > All is updated, But still having issues?
 
-##Step 2:
+## Step 2:
 Double Check your Servers Software:
 ```
 SpongeForge and Forge version check:
