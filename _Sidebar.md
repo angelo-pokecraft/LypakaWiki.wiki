@@ -9,5 +9,5 @@
 **GCES add-on options:**
 
 
-**Bug-Fixes (Config edits)
+**Bug-Fixes (Config edits)**
 * [LG-Gens](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator-Generations-hotfix-nullpointer-error)
