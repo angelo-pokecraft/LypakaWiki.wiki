@@ -1,2 +1,2 @@
-**Basics**
-* - [Let's get Started](/)
+**Basics:**
+*         [Let's get Started](/)
