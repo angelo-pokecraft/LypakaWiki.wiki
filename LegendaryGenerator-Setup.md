@@ -105,10 +105,10 @@ To edit all the messages and find the special perms on the message types, open t
 All perms are handled by Luckperms and can easily be added to groups.\
 
 When a message appears to *double* broadcast for a group, you can add the default perm:\
-legendarygenerator.broadcast.default to the Default group.\
-legendarygenerator.broadcast.donor to a bought or won rank.\
-and legendarygenerator.broadcast.staff to your staff ranks.\
-To disable the messages from **Dupelicating** you can add context to perms.
+**legendarygenerator.broadcast.default** to the Default group.\
+**legendarygenerator.broadcast.donor** to a bought or won rank.\
+and **legendarygenerator.broadcast.staff** to your staff ranks.\
+To disable the messages from **Duplicating** you can add context to perms.
 Example:
 ![perms setup](https://i.imgur.com/YCEL89w.png)
 
