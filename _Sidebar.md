@@ -12,3 +12,6 @@
 
 **Bug-Fixes (Config edits)**
 * [LG-Gens](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator-Generations-hotfix-nullpointer-error)
+
+**Example Configs:**
+* [Configs](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Docs-Examples)
