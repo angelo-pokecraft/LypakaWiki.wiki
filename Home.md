@@ -16,6 +16,7 @@ Jump to the plugin you need some information on:
 - Population Control
 
 ## Recommended Server Software:
+**NOTICE: This is recommended due to multiple servers using these versions without issues. Generations uses an older API7 of SpongeForge as that supports more plugins then the 7.3.0 release as of now, Nucleus v2 is NOT TESTED, Use at your own risk! Bug Reports via [Discord](https://discord.gg/BYcpbJZcww)**\
 *Generations:* [Forge Version: 1.12.2 - 14.23.5.2847](https://adfoc.us/serve/sitelinks/?id=271228&url=https://files.minecraftforge.net/maven/net/minecraftforge/forge/1.12.2-14.23.5.2847/forge-1.12.2-14.23.5.2847-installer.jar) **==** [SpongeForge Version: 1.12.2-2838-7.2.3](https://repo.spongepowered.org/maven/org/spongepowered/spongeforge/1.12.2-2838-7.2.3/spongeforge-1.12.2-2838-7.2.3.jar) \
 *Reforged:* [Forge Version: 1.12.2 - 14.23.5.2854](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.12.2.html) **==** [SpongeForge Version: 1.12.2-2838-7.3.0](https://repo.spongepowered.org/maven/org/spongepowered/spongeforge/1.12.2-2838-7.3.0/spongeforge-1.12.2-2838-7.3.0.jar)
 
