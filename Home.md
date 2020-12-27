@@ -4,6 +4,7 @@ Lypaka is a Pixelmon/SpongeForge plugin developer with a good amount of plugins,
 To learn more or try one of his plugins join the Discord lounge [here.](https://discord.gg/BYcpbJZcww)
 
 Jump to the plugin you need some information on:
+**Note: Currently not all Plugins are added to the Wiki**
 
 - [PokéSearch](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Search)
 - PokéBoosters
