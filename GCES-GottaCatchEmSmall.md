@@ -1,5 +1,5 @@
 ## Limiting players and making them unlock more with a progression based system.
-GCES, or GottaCatchEmSmall is a plugin that is able to limit players abilities.\
+GCES, or GottaCatchEmSmall is a plugin that is able to limit players abilities.
 
 **What GCES can limit:**
 - Leveling
