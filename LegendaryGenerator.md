@@ -3,6 +3,8 @@ Yep, you got it right!
 LegendaryGenerator is able to stop all normal Pixelmon Legendaries from spawning, and applying/implementing it's own, *better* system.\
 LegendaryGenerator is made in 2 version, for **Generations** and **Reforged!**
 
+**Note: This is ONLY the legendarygenerator.conf**
+
 ## Setting your Legendary Spawn Period.
 Upon opening the **legendarygenerator.conf** file, you will find a small list of settings.\
 Example:
@@ -30,6 +32,8 @@ Once a Pokémon is spawned within those 30 minutes, it will reset it's timer bac
 
 ## What more options are there?
 
+* **Broadcast-Message=""**\
+Adjust the spawn message to your liking!
 * **Shiny-Chance**\
 Let's you set the random chance a spawned **Legendary** is shiny or not.
 * **Legendary-Spawn-Chance**\
