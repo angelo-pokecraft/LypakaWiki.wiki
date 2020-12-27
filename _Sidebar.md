@@ -8,10 +8,10 @@
 * [GCES/GottaCatchEmSmall](https://github.com/angelo-pokecraft/LypakaWiki/wiki/GCES-GottaCatchEmSmall)
 
 **GCES add-on options:**
-* [soon](#)
+* [Add-On(s)](https://github.com/angelo-pokecraft/LypakaWiki/wiki/GCES-GottaCatchEmSmall)
 
-**Bug-Fixes (Config edits)**
-* [LG-Gens](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator-Generations-hotfix-nullpointer-error)
-
+**Troubleshooting**
+* [LegendaryGen. Nullpointer error (fix)](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator-Generations-hotfix-nullpointer-error)
+* [Troubleshooting](#)
 **Example Configs:**
 * [Configs](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Docs-Examples)
