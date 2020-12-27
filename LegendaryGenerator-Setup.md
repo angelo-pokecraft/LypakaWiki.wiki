@@ -64,11 +64,36 @@ Worlds {
     }
 }
 ```
-**Example of a blacklist-list:**
+## Let's customize the spawns.
+Basic information first.\
+The *Blacklist* prevents the Legendary from spawning inside that Biome.\
+The *Whitelist* allows the Legendary to be spawned in that Biome.\
+
+**Note:**\
+Always try to use only **one** type of black/white list at a time!\
+When disabling worlds with a Biome list this is possible.\
+But make sure you do not add the survival/play world to the blacklist!\
+
+
+**Example of a Biome blacklist-list:**
 ```
     Blacklist {
         "minecraft:ocean"=[
             "Lugia"
+        ]
+        "minecraft:plains"=[
+            "Solgaleo"
+        ]
+    }
+```
+**Example of a Biome whitelist-list:**
+```
+    Whitelist {
+        "minecraft:plains"=[
+            "Lunala"
+        ]
+        "minecraft:jungle"=[
+            "Mew"
         ]
     }
 ```
