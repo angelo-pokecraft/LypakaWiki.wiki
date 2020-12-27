@@ -61,6 +61,8 @@ If you are making a Story based progression system and want your players to unlo
 The option to enable Unlock-Per-Pokémon, is fully optional and disabled by default.
 
 ## Perms for unlocking
+**Perms for UNLOCKING special skills/abilities restricted by GCES are NOT to be placed in LuckPerms.**\
+**Perms provided in the list below are to be given with TrainerCommands or another way to execute the GCES command.**
 
 ***
 **Leveling:** *gces.leveling.unlocked* <-- Disables Leveling entirely, By default given on-join. Overrides Tier Levels.\
