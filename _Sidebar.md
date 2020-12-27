@@ -1,2 +1,2 @@
 **Basics:**
-* [Let's get Started](/)
+* [Let's get Started](https://github.com/yourioshelper/LypakaWiki/wiki)
