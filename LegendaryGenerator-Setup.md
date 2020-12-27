@@ -1,5 +1,7 @@
 ## Initial setup:
 
+This setup wiki page will **not** cover all items inside the plugin, This wiki is made for the purpose of learning to understand the workings of LegendaryGenerator and it's config files to provide a smoother setup.
+
 We will begin the setup of LegendaryGenerator inside the **legendarygenerator.conf**\
 
 ## Setting your Legendary Spawn Period.
