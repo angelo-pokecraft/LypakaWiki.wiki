@@ -1,0 +1,74 @@
+## Initial setup:
+
+We will begin the setup of LegendaryGenerator inside the **legendarygenerator.conf**\
+
+## Setting your Legendary Spawn Period.
+Upon opening the **legendarygenerator.conf** file, you will find a small list of settings.\
+Example:
+```
+Legendary-Spawn-Interval-Max=80
+Legendary-Spawn-Interval-Min=50
+```
+Now as you can see the *Min* is set to 50, while *Max* is set to 80.\
+This means that every 50 **minutes** there is a 30 minute long period where the plugin will randomly spawn **1 Legendary** Pokémon.
+Once a Pokémon is spawned within those 30 minutes, it will reset it's timer back to 50 minutes until a new 30 minute window opens up.
+
+> The Meltan in the Black and Whitelist of the example given above has been added there to prevent the Generations version from spawning Meltan's as a Legendary Pokémon every XX spawn window, and it allows Pixelmon to spawn a Meltan normally due to the Whitelist.
+
+## Setting up the whitelist and blacklist
+
+**Normal Biome spawning**\
+Copy/Paste the conf file below into your **custom-spawn-settings.conf**
+
+```
+Biomes {
+    Blacklist {
+        "minecraft:ocean"=[
+            ""
+        ]
+    }
+    Whitelist {
+        "minecraft:plains"=[
+            ""
+        ]
+    }
+}
+Custom-Spawns {
+    "biomesoplenty:shrubland"=[
+        ""
+    ]
+}
+Dimensions {
+    Blacklist {
+        "minecraft:nether"=[
+            ""
+        ]
+    }
+    Whitelist {
+        "pixelmon:ultra_space"=[
+            "",
+            ""
+        ]
+    }
+}
+Worlds {
+    Blacklist {
+        "pixelbuilt"=[
+            ""
+        ]
+    }
+    Whitelist {
+        "legendaryworld"=[
+            ""
+        ]
+    }
+}
+```
+**Example of a blacklist-list:**
+```
+    Blacklist {
+        "minecraft:ocean"=[
+            "Lugia"
+        ]
+    }
+```
