@@ -21,6 +21,6 @@ For **Generations:**\
 **Nucleus:** [v1.14.7-S7.1](https://ore.spongepowered.org/Nucleus/Nucleus/versions/1.14.7-S7.1)
 
 For **Reforged:**\
-[Forge Version: 1.12.2 - 14.23.5.2854](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.12.2.html)\
-[SpongeForge Version: 1.12.2-2838-7.3.0](https://repo.spongepowered.org/maven/org/spongepowered/spongeforge/1.12.2-2838-7.3.0/spongeforge-1.12.2-2838-7.3.0.jar)\
-[Nucleus - Latest:](https://ore.spongepowered.org/Nucleus/Nucleus/versions/2.2.7)
+**Forge:** [Forge Version: 1.12.2 - 14.23.5.2854](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.12.2.html)\
+**SpongeForge:** [SpongeForge Version: 1.12.2-2838-7.3.0](https://repo.spongepowered.org/maven/org/spongepowered/spongeforge/1.12.2-2838-7.3.0/spongeforge-1.12.2-2838-7.3.0.jar)\
+**Nucleus:** [Nucleus - Latest:](https://ore.spongepowered.org/Nucleus/Nucleus/versions/2.2.7)
