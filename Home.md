@@ -9,7 +9,7 @@ Jump to the plugin you need some information on:
 - PokéBoosters
 - PixelSkills
 - [LegendaryGenerator](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator)
-- GCES (GottaCatchEmSmall)
+- [GCES (GottaCatchEmSmall)](https://github.com/angelo-pokecraft/LypakaWiki/wiki/GCES-GottaCatchEmSmall)
 - TM Factory
 - PokéDuel
 - SafariZone
