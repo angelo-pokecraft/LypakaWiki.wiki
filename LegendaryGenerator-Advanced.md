@@ -20,7 +20,7 @@ Biomes {
     }
     Whitelist {              < Starts the first Whitelisted BiomeSpawn list
         "minecraft:plains"=[
-            Lunala        < Allows only these Legendaries ns to spawn in said Biome.
+            Lunala        < Allows only these Legendaries to spawn in said Biome.
         ]
     }
     {              < Starts the first Whitelisted BiomeSpawn list
