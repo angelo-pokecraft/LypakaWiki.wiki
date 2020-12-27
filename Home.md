@@ -8,7 +8,7 @@ Jump to the plugin you need some information on:
 - [PokéSearch](https://github.com/yourioshelper/LypakaWiki/wiki/Pok%C3%A9Search)
 - PokéBoosters
 - PixelSkills
-- LegendaryGenerator
+- [LegendaryGenerator](https://github.com/yourioshelper/LypakaWiki/wiki/LegendaryGenerator)
 - GCES (GottaCatchEmSmall)
 - TM Factory
 - PokéDuel
