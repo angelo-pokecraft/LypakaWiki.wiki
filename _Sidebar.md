@@ -8,3 +8,6 @@
 
 **Plugin Advanced Setups:**
 * [LegendaryGenerator](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator-Advanced)
+
+**Bug-Fixes (Config edits)
+* [LG-Gens](#)
