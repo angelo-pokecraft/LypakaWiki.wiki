@@ -63,12 +63,12 @@ The option to enable Unlock-Per-Pokémon, is fully optional and disabled by defa
 ## Perms for unlocking
 
 ***
-**Leveling:** *gces.leveling.unlocked* <-- Disables Leveling entirely, By default given on-join. Overrides Tier Levels.
-**Evolving:** *gces.evolving.unlocked*
-**Mega Evolving:** *gces.megaevolving.unlocked*
-**Z-Moves:** *gces.zmoves.unlocked*
-**Legendary Catching:** *gces.catching.legendary* <-- Default perm unless Unlock-Per-Legendary is turned to true.
-**Trade Machine:** *gces.trading.unlocked*
+**Leveling:** *gces.leveling.unlocked* <-- Disables Leveling entirely, By default given on-join. Overrides Tier Levels.\
+**Evolving:** *gces.evolving.unlocked*\
+**Mega Evolving:** *gces.megaevolving.unlocked*\
+**Z-Moves:** *gces.zmoves.unlocked*\
+**Legendary Catching:** *gces.catching.legendary* <-- Default perm unless Unlock-Per-Legendary is turned to true.\
+**Trade Machine:** *gces.trading.unlocked*\
 **Unlock-Per-Legendary:** *gces.legendary.tierX*, *gces.mythicals.unlocked*, *gces.arceus.unlocked*
 
 ## TrainerCommands sidemod (Tier-Up when the player wins)
