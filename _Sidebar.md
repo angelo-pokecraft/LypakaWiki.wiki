@@ -12,6 +12,7 @@
 
 **Troubleshooting**
 * [LegendaryGen. Nullpointer error (fix)](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator-Generations-hotfix-nullpointer-error)
-* [Troubleshooting](#)/
+* [Troubleshooting](#)
+
 **Example Configs:**
 * [Configs](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Docs-Examples)
