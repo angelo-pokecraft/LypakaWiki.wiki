@@ -57,14 +57,19 @@ Have Legendary Pokémon spawn at them, or receive them from others.\
 When GCES notices a Legendary Pokémon is being traded to a player, the action get's blocked and reversed.\
 Catching is impossible, even with Master Balls, Until they obtain the special permission that allows them to get Legendary Pokémon.
 
+If you are making a Story based progression system and want your players to unlock Legendary Pokémon, Per, Pokémon. GCES offers that option as well!\
+The option to enable Unlock-Per-Pokémon, is fully optional and disabled by default.
+
 ## Perms for unlocking
 
 ***
-**Evolving:**\
-**Mega Evolving:**\
-**Z-Moves:**\
-**Legendary Catching:**\
-**Trade Machine:**
+**Leveling:** *gces.leveling.unlocked* <-- Disables Leveling entirely, By default given on-join. Overrides Tier Levels.
+**Evolving:** *gces.evolving.unlocked*
+**Mega Evolving:** *gces.megaevolving.unlocked*
+**Z-Moves:** *gces.zmoves.unlocked*
+**Legendary Catching:** *gces.catching.legendary* <-- Default perm unless Unlock-Per-Legendary is turned to true.
+**Trade Machine:** *gces.trading.unlocked*
+**Unlock-Per-Legendary:** *gces.legendary.tierX*, *gces.mythicals.unlocked*, *gces.arceus.unlocked*
 
 ## TrainerCommands sidemod (Tier-Up when the player wins)
 *Perm needed in LuckPerms:* gces.command.admin, gces.command.list, trainercommands.command.tedit
