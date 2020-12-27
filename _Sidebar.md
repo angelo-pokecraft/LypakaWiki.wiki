@@ -7,4 +7,4 @@
 * [LegendaryGenerator](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator)
 
 **Plugin Advanced Setups:**
-* [LegendaryGenerator](#)
+* [LegendaryGenerator](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator-Advanced)
