@@ -56,12 +56,12 @@ Dimensions {
 Worlds {
     Blacklist {
         "pixelbuilt"=[
-            ""
+            "mew"
         ]
     }
     Whitelist {
         "legendaryworld"=[
-            ""
+            "any"
         ]
     }
 }
@@ -113,8 +113,6 @@ Example:
 ![perms setup](https://i.imgur.com/YCEL89w.png)
 
 Of course this will need to be duplicated at staff ranks.\
-
-> In version 3.1.0, Generations version of LegendaryGenerator is a small issue present concerning a placeholder. to fix it go [here.](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator-Generations-hotfix-nullpointer-error)
 
 ## GCES and LegendaryGenerator
 To learn more about GCES add-on options and plugins please go [here.](https://github.com/angelo-pokecraft/LypakaWiki/wiki/GCES-Add-on(s))
