@@ -29,7 +29,7 @@ Plugin list:\
 
 ***
 
-## Plugins work and have been tested on: (Generations 8.2.2)
+## Plugins work and have been tested on: (Generations 8.2.2, Reforged 8.1.2)
 ![Sponge Version](https://i.imgur.com/BVcwV1U.png)
 ![Nucleus Version Info](https://i.imgur.com/abafj0Q.png)
 ***
