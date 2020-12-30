@@ -11,7 +11,6 @@
 * [Add-On(s)](https://github.com/angelo-pokecraft/LypakaWiki/wiki/GCES-GottaCatchEmSmall)
 
 **Troubleshooting**
-* [LegendaryGen. Nullpointer error (fix)](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator-Generations-hotfix-nullpointer-error)
 * [Troubleshooting](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Troubleshooting)
 
 **Example Configs:**
