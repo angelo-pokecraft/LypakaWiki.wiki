@@ -24,80 +24,27 @@ Copy/Paste the conf file below into your **custom-spawn-settings.conf**
 
 ```
 Biomes {
-    Blacklist {
-        "minecraft:ocean"=[
-            ""
-        ]
-    }
-    Whitelist {
-        "minecraft:plains"=[
-            ""
-        ]
-    }
+    Blacklist {}
+    Whitelist {}
 }
-Custom-Spawns {
-    "biomesoplenty:shrubland"=[
-        ""
-    ]
-}
+Custom-Spawns {}
+# This list is for allowing Pixelmon's broken ass default spawner to spawn the legendaries defined inside of it..if you choose to do so for some strange reason
+Default-Pixelmon-Spawner-Whitelist=[
+    Meltan,
+    Melmetal
+]
 Dimensions {
-    Blacklist {
-        "minecraft:nether"=[
-            ""
-        ]
-    }
-    Whitelist {
-        "pixelmon:ultra_space"=[
-            "",
-            ""
-        ]
-    }
+    Blacklist {}
+    Whitelist {}
 }
 Worlds {
     Blacklist {
-        "pixelbuilt"=[
-            "mew"
+        spawn=[
+            any
         ]
     }
-    Whitelist {
-        "legendaryworld"=[
-            "any"
-        ]
-    }
+    Whitelist {}
 }
-```
-## Let's customize the spawns.
-Basic information first.\
-The *Blacklist* prevents the Legendary from spawning inside that Biome.\
-The *Whitelist* allows the Legendary to be spawned in that Biome.\
-
-**Note:**\
-Always try to use only **one** type of black/white list at a time!\
-When disabling worlds with a Biome list this is possible.\
-But make sure you do not add the survival/play world to the blacklist!\
-
-
-**Example of a Biome blacklist-list:**
-```
-    Blacklist {
-        "minecraft:ocean"=[
-            "Lugia"
-        ]
-        "minecraft:plains"=[
-            "Solgaleo"
-        ]
-    }
-```
-**Example of a Biome whitelist-list:**
-```
-    Whitelist {
-        "minecraft:plains"=[
-            "Lunala"
-        ]
-        "minecraft:jungle"=[
-            "Mew"
-        ]
-    }
 ```
 
 ## Messages
@@ -109,11 +56,96 @@ When a message appears to *double* broadcast for a group, you can add the defaul
 **legendarygenerator.broadcast.donor** to a bought or won rank.\
 and **legendarygenerator.broadcast.staff** to your staff ranks.\
 To disable the messages from **Duplicating** you can add context to perms.
-Example:
+Example:\
 ![perms setup](https://i.imgur.com/YCEL89w.png)
 
-Of course this will need to be duplicated at staff ranks.\
+Of course this will need to be duplicated at staff ranks.
+
+## Cleaned messages file for easier use
+```
+Broadcast-Messages {
+    Groups=[
+        "legendarygenerator.broadcast.default"
+    ]
+    Messages {
+        "legendarygenerator.broadcast.default" {
+            Chat-Message-Hover {
+                Text="&6&l%pokemon-hover% &7has spawned near &e&l%player%!"
+            }
+            Display-Type=Chat-Message-Hover
+        }
+    }
+}
+Capture-Messages {
+    Groups=[
+        "legendarygenerator.broadcast.default"
+    ]
+    Messages {
+        "legendarygenerator.broadcast.default" {
+            Text="&6The &eLegendary &6was captured!"
+        }
+    }
+}
+Despawn-Messages {
+    Groups=[
+        "legendarygenerator.broadcast.default"
+    ]
+    Messages {
+        "legendarygenerator.broadcast.default" {
+            Text="&eThe &6Legendary &efled!"
+        }
+    }
+}
+Fail-Messages {
+    Groups=[
+        "legendarygenerator.broadcast.default"
+    ]
+    Messages {
+        "legendarygenerator.broadcast.default" {
+            Text="&eThe &6Legendary &edidn't spawn!"
+        }
+    }
+}
+Hover-Text {
+    Groups=[
+        "legendarygenerator.broadcast.default"
+    ]
+    Messages {
+        "legendarygenerator.broadcast.default"=[
+            "&cLevel: &e%level%",
+            "&cAbility: &e%ability%",
+            "&cIVs: &e%ivs%",
+            "&cNature: &e%nature%"
+        ]
+    }
+}
+Kill-Messages {
+    Groups=[
+        "legendarygenerator.broadcast.default"
+    ]
+    Messages {
+        "legendarygenerator.broadcast.default" {
+            Text="&eThe &6Legendary &ewas defeated!"
+        }
+    }
+}
+```
 
 ## GCES and LegendaryGenerator
 To learn more about GCES add-on options and plugins please go [here.](https://github.com/angelo-pokecraft/LypakaWiki/wiki/GCES-Add-on(s))
 
+## Recreating the LastLegend command.
+
+First of all, Grab the plugin [SimpleCommands](https://ore.spongepowered.org/Ve6om/SimpleCommands)\
+Now all you need, is this piece of config code for the plugin:
+> Nucleus is a requirement for this as it uses a /sudo command.
+```
+        {
+            command=ll
+            console-command="sudo {player} legendgen list"
+            hovermessage=""
+            link=""
+            message=""
+            permission=""
+        }
+```
