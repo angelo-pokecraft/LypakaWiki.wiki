@@ -15,8 +15,6 @@ Now as you can see the *Min* is set to 50, while *Max* is set to 80.\
 This means that every 50 **minutes** there is a 30 minute long period where the plugin will randomly spawn **1 Legendary** Pokémon.
 Once a Pokémon is spawned within those 30 minutes, it will reset it's timer back to 50 minutes until a new 30 minute window opens up.
 
-> The Meltan in the Black and Whitelist of the example given above has been added there to prevent the Generations version from spawning Meltan's as a Legendary Pokémon every XX spawn window, and it allows Pixelmon to spawn a Meltan normally due to the Whitelist.
-
 ## Setting up the whitelist and blacklist
 
 **Normal Biome spawning**\
@@ -46,6 +44,7 @@ Worlds {
     Whitelist {}
 }
 ```
+> The Meltan in the Black and Whitelist of the example given above has been added there to prevent the Generations version from spawning Meltan's as a Legendary Pokémon every XX spawn window, and it allows Pixelmon to spawn a Meltan normally due to the Whitelist.
 
 ## Messages
 To edit all the messages and find the special perms on the message types, open the **messages.conf.**\
