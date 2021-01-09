@@ -6,7 +6,6 @@ Lypaka is a Pixelmon/SpongeForge plugin developer with a good amount of plugins,
 To learn more or try one of his plugins join the Discord lounge [here.](https://discord.gg/BYcpbJZcww)
 ***
 Plugin list:\
-**Note: Currently not all Plugins are added to the Wiki!**
 
 ### Generations Only
 - Passive Events----------------------------------[Ore Page](http://ore.spongepowered.org/ryan96t/PassiveEvents) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Generation-Plugins-Only)
