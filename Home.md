@@ -10,15 +10,15 @@ Plugin list:\
 
 - Passive Events----------------------------------[Ore Page](http://ore.spongepowered.org/ryan96t/PassiveEvents)
 - Pokérus--------------------------------------------[Ore Page](http://ore.spongepowered.org/ryan96t/Pokerus)
-- [PokéSearch](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Search) ----------------------------------------- [Ore Page](http://ore.spongepowered.org/ryan96t/PokeSearch)
-- PokéBoosters------------------------------------------ Discord Only
-- PixelSkills------------------------------------------------- Discord Only
-- [LegendaryGenerator](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator)--------------------------------------- [Ore Page](http://ore.spongepowered.org/ryan96t/Legendary-Generator)
-- [GCES (GottaCatchEmSmall)](https://github.com/angelo-pokecraft/LypakaWiki/wiki/GCES-GottaCatchEmSmall) ----------------------------- [Ore Page](http://ore.spongepowered.org/ryan96t/Gotta-Catch-Em-Small)
+- [PokéSearch](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Search) ----------------------------------------- [Ore Page](http://ore.spongepowered.org/ryan96t/PokeSearch) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Search)
+- PokéBoosters------------------------------------------ Discord Only ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Boosters)
+- PixelSkills------------------------------------------------- Discord Only ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/PixelSkills)
+- [LegendaryGenerator](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator)--------------------------------------- [Ore Page](http://ore.spongepowered.org/ryan96t/Legendary-Generator) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator-Setup)
+- [GCES (GottaCatchEmSmall)](https://github.com/angelo-pokecraft/LypakaWiki/wiki/GCES-GottaCatchEmSmall) ----------------------------- [Ore Page](http://ore.spongepowered.org/ryan96t/Gotta-Catch-Em-Small) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/GCES-GottaCatchEmSmall)
 - TM Factory-------------------------------------------- [Ore Page](http://ore.spongepowered.org/ryan96t/TM-Factory)
 - PokéDuel-------------------------------------------- Discord Only
 - SafariZone---------------------------------------- Discord Only
-- Population Control------------------------------ [Ore Page](http://ore.spongepowered.org/ryan96t/Population-Control)
+- Population Control------------------------------ [Ore Page](http://ore.spongepowered.org/ryan96t/Population-Control) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/PopulationControl)
 
 ***
 
