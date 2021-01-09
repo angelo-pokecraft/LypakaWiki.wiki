@@ -20,7 +20,7 @@ Plugin list:\
 - TM Factory-------------------------------------------- [Ore Page](http://ore.spongepowered.org/ryan96t/TM-Factory)
 - PokéDuel-------------------------------------------- Discord Only
 - SafariZone---------------------------------------- Discord Only
-- Population Control------------------------------ [Ore Page](http://ore.spongepowered.org/ryan96t/Population-Control) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/PopulationControl) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/PopulationControl)
+- Population Control------------------------------ [Ore Page](http://ore.spongepowered.org/ryan96t/Population-Control) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/PopulationControl)
 
 ***
 
