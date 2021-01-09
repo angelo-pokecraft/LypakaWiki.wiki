@@ -9,8 +9,8 @@ Plugin list:\
 **Note: Currently not all Plugins are added to the Wiki!**
 
 ### Generations Only
-- Passive Events----------------------------------[Ore Page](http://ore.spongepowered.org/ryan96t/PassiveEvents) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/gensonly)
-- Pokérus--------------------------------------------[Ore Page](http://ore.spongepowered.org/ryan96t/Pokerus) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/gensonly)
+- Passive Events----------------------------------[Ore Page](http://ore.spongepowered.org/ryan96t/PassiveEvents) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Generation-Plugins-Only)
+- Pokérus--------------------------------------------[Ore Page](http://ore.spongepowered.org/ryan96t/Pokerus) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Generation-Plugins-Only)
 ### Reforged and Generations
 - [PokéSearch](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Search) ----------------------------------------- [Ore Page](http://ore.spongepowered.org/ryan96t/PokeSearch) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Search)
 - PokéBoosters------------------------------------------ Discord Only ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Boosters)
