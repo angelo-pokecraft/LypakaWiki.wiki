@@ -11,6 +11,7 @@
 * [PokéDuel](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Duel)
 * [Population Control](https://github.com/angelo-pokecraft/LypakaWiki/wiki/PopulationControl)
 * [PixelSkills](https://github.com/angelo-pokecraft/LypakaWiki/wiki/PixelSkills)
+* [Pokerus/Passive Events](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Generation-Plugins-Only)
 
 **GCES add-on options:**
 * [Add-On(s)](https://github.com/angelo-pokecraft/LypakaWiki/wiki/GCES-GottaCatchEmSmall)
