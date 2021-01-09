@@ -18,7 +18,7 @@ To learn more or try one of his plugins join the Discord lounge [here.](https://
 - [GCES (GottaCatchEmSmall)](https://github.com/angelo-pokecraft/LypakaWiki/wiki/GCES-GottaCatchEmSmall) ----------------------------- [Ore Page](http://ore.spongepowered.org/ryan96t/Gotta-Catch-Em-Small) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/GCES-GottaCatchEmSmall)
 - TM Factory-------------------------------------------- [Ore Page](http://ore.spongepowered.org/ryan96t/TM-Factory)
 - PokéDuel-------------------------------------------- Discord Only ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Duel)
-- SafariZone---------------------------------------- Discord Only
+- SafariZone---------------------------------------- Discord Only ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/SafariZone)
 - Population Control------------------------------ [Ore Page](http://ore.spongepowered.org/ryan96t/Population-Control) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/PopulationControl)
 
 ***
