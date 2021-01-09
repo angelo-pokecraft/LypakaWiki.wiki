@@ -9,6 +9,7 @@
 * [GCES/GottaCatchEmSmall](https://github.com/angelo-pokecraft/LypakaWiki/wiki/GCES-GottaCatchEmSmall)
 * [PokéBoosters](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Boosters)
 * [PokéDuel](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Duel)
+* [Population Control](https://github.com/angelo-pokecraft/LypakaWiki/wiki/PopulationControl)
 
 **GCES add-on options:**
 * [Add-On(s)](https://github.com/angelo-pokecraft/LypakaWiki/wiki/GCES-GottaCatchEmSmall)
