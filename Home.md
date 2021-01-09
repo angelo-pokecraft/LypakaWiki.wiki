@@ -8,8 +8,10 @@ To learn more or try one of his plugins join the Discord lounge [here.](https://
 Plugin list:\
 **Note: Currently not all Plugins are added to the Wiki!**
 
-- Passive Events----------------------------------[Ore Page](http://ore.spongepowered.org/ryan96t/PassiveEvents)
-- Pokérus--------------------------------------------[Ore Page](http://ore.spongepowered.org/ryan96t/Pokerus)
+### Generations Only
+- Passive Events----------------------------------[Ore Page](http://ore.spongepowered.org/ryan96t/PassiveEvents) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/gensonly)
+- Pokérus--------------------------------------------[Ore Page](http://ore.spongepowered.org/ryan96t/Pokerus) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/gensonly)
+### Reforged and Generations
 - [PokéSearch](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Search) ----------------------------------------- [Ore Page](http://ore.spongepowered.org/ryan96t/PokeSearch) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Search)
 - PokéBoosters------------------------------------------ Discord Only ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Boosters)
 - PixelSkills------------------------------------------------- Discord Only ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/PixelSkills)
