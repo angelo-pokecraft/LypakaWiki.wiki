@@ -18,7 +18,7 @@ Plugin list:\
 - [LegendaryGenerator](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator)--------------------------------------- [Ore Page](http://ore.spongepowered.org/ryan96t/Legendary-Generator) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/LegendaryGenerator-Setup)
 - [GCES (GottaCatchEmSmall)](https://github.com/angelo-pokecraft/LypakaWiki/wiki/GCES-GottaCatchEmSmall) ----------------------------- [Ore Page](http://ore.spongepowered.org/ryan96t/Gotta-Catch-Em-Small) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/GCES-GottaCatchEmSmall)
 - TM Factory-------------------------------------------- [Ore Page](http://ore.spongepowered.org/ryan96t/TM-Factory)
-- PokéDuel-------------------------------------------- Discord Only
+- PokéDuel-------------------------------------------- Discord Only ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/Pok%C3%A9Duel)
 - SafariZone---------------------------------------- Discord Only
 - Population Control------------------------------ [Ore Page](http://ore.spongepowered.org/ryan96t/Population-Control) ---> [Wiki](https://github.com/angelo-pokecraft/LypakaWiki/wiki/PopulationControl)
 
