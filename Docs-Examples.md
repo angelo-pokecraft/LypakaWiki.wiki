@@ -1,6 +1,6 @@
 ## LegendaryGenerator Example:
-**Version: 3.1.0+**
-Basic Example Map/Folder, Download it [here.](#)\
+**Version: 3.1.3+**
+Basic Example Map/Folder, Download it [here.](https://github.com/angelo-pokecraft/LypakaWiki/blob/main/LegendaryGenerator-v3.1.3-config-files.zip)\
 **Broken**
 
 ## GCES Example:
